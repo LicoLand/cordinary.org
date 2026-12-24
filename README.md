@@ -1,10 +1,10 @@
-# licoarc.com
+# cordinary.org
 
 Updated: 2026-11-17
 
-English public documentation for Lico Arc Protocol. The website is an
+English public documentation for Cordinary Protocol. The website is an
 orientation layer; normative protocol and lifecycle authority remains in the
-public [Lico Arc Protocol repository](https://github.com/LicoLand/LicoArc).
+public [Cordinary Protocol repository](https://github.com/LicoLand/Cordinary).
 
 The current source projects V1 / Generation 1 as a Candidate with definition
 status COMPLETE, eight complete mandatory capabilities, session eligibility,
@@ -27,7 +27,7 @@ review images, DNS preparation, and development tools stay outside that tree.
 ## Publication state
 
 The public repository has GitHub Pages enabled in branch mode, publishing
-docs/ from main with the custom domain licoarc.com. A CI workflow validates
+docs/ from main with the custom domain cordinary.org. A CI workflow validates
 the candidate on every push; the branch build is the only deploy path.
 Deployment state comes from the latest Pages build result and subsequent
 HTTPS plus apex and www read-back; this source file does not encode a
@@ -50,7 +50,7 @@ index. /robots.txt permits crawling and advertises /sitemap.xml. The llms.txt
 index links directly to maintained canonical Markdown sources; it is a
 retrieval aid and does not guarantee indexing, ranking, or citation.
 
-For an HTTPS publication, submit https://licoarc.com/sitemap.xml in Google
+For an HTTPS publication, submit https://cordinary.org/sitemap.xml in Google
 Search Console and Bing Webmaster Tools and inspect actual indexing results.
 Google enables generative-AI inclusion by default; verify that the property has
 not been excluded and inspect the separate generative-AI impressions report.

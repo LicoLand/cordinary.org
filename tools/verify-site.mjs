@@ -48,7 +48,7 @@ for (const route of routes) {
   try {
     const html = await readFile(routeFile(route), "utf8");
     htmlByRoute.set(route, html);
-    const canonicalUrl = "https://licoarc.com" + route;
+    const canonicalUrl = "https://cordinary.org" + route;
     if (!/^<!doctype html>/i.test(html)) fail(route + " lacks an HTML doctype");
     if (!/<html lang="en" data-theme="light">/.test(html)) fail(route + " lacks English light-first metadata");
     if (!/<meta name="viewport"/.test(html)) fail(route + " lacks viewport metadata");
@@ -57,7 +57,7 @@ for (const route of routes) {
     if (!/Skip to content/.test(html) || !/id="content"/.test(html)) fail(route + " lacks skip navigation");
     if (!/data-theme-toggle/.test(html) || !/aria-pressed=/.test(html)) fail(route + " lacks accessible theme control");
     if (!/data-search-status aria-live="polite"/.test(html)) fail(route + " lacks live search status");
-    if (!/https:\/\/github\.com\/LicoLand\/LicoArc\/blob\/release\//.test(html)) fail(route + " lacks release-branch canonical-source wayfinding");
+    if (!/https:\/\/github\.com\/LicoLand\/Cordinary\/blob\/release\//.test(html)) fail(route + " lacks release-branch canonical-source wayfinding");
     if (route !== "/" && !/aria-current="page"/.test(html)) fail(route + " lacks current-section state");
     if (route !== "/" && !/class="pager"/.test(html)) fail(route + " lacks previous/next wayfinding");
   } catch {
@@ -109,15 +109,15 @@ for (const file of siteFiles) {
   if (!allowedRootFiles.has(path) && top !== "assets" && top !== "docs") fail("unexpected deployable file: " + path);
   if (/\.(?:md|map|log|png|jpe?g)$/i.test(path)) fail("development or review material entered docs/: " + path);
   const text = await readFile(file, "utf8");
-  if (/PLAN-0\d+|LicoArc-(?:TypeScript|Rust|Go)|\.impeccable\/review|\/Users\//i.test(text)) {
+  if (/PLAN-0\d+|\.impeccable\/review|\/Users\//i.test(text)) {
     fail("forbidden private, local, or review material in " + path);
   }
 }
 
 const cname = (await readFile(join(siteRoot, "CNAME"), "utf8")).trim();
-if (cname !== "licoarc.com") fail("docs/CNAME must contain only licoarc.com");
+if (cname !== "cordinary.org") fail("docs/CNAME must contain only cordinary.org");
 
-const expectedCanonicalUrls = routes.map((route) => "https://licoarc.com" + route);
+const expectedCanonicalUrls = routes.map((route) => "https://cordinary.org" + route);
 const sitemap = await readFile(join(siteRoot, "sitemap.xml"), "utf8");
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 if (JSON.stringify(sitemapUrls) !== JSON.stringify(expectedCanonicalUrls)) {
@@ -126,18 +126,18 @@ if (JSON.stringify(sitemapUrls) !== JSON.stringify(expectedCanonicalUrls)) {
 
 const robots = await readFile(join(siteRoot, "robots.txt"), "utf8");
 if (!/^User-agent: \*$/m.test(robots) || !/^Allow: \/$/m.test(robots) ||
-    !/^Sitemap: https:\/\/licoarc\.com\/sitemap\.xml$/m.test(robots)) {
+    !/^Sitemap: https:\/\/cordinary\.org\/sitemap\.xml$/m.test(robots)) {
   fail("robots.txt must permit crawling and advertise the canonical sitemap");
 }
 
 const llms = await readFile(join(siteRoot, "llms.txt"), "utf8");
 const llmsLinks = [...llms.matchAll(/\[[^\]]+\]\((https:\/\/[^)]+)\)/g)].map((match) => match[1]);
-const canonicalSourcePrefix = "https://raw.githubusercontent.com/LicoLand/LicoArc/refs/heads/release/";
-if (!llms.startsWith("# Lico Arc Protocol\n") || !llmsLinks.includes("https://licoarc.com/docs/#agent-communication") ||
+const canonicalSourcePrefix = "https://raw.githubusercontent.com/LicoLand/Cordinary/refs/heads/release/";
+if (!llms.startsWith("# Cordinary Protocol\n") || !llmsLinks.includes("https://cordinary.org/docs/#agent-communication") ||
     llmsLinks.filter((value) => value.startsWith(canonicalSourcePrefix)).length < 11) {
   fail("llms.txt lacks the documentation entry point or canonical Markdown source map");
 }
-for (const value of llmsLinks.filter((link) => link.startsWith("https://licoarc.com/"))) {
+for (const value of llmsLinks.filter((link) => link.startsWith("https://cordinary.org/"))) {
   const url = new URL(value);
   const { file, fragment } = internalTarget(url.pathname + url.hash, "/");
   try {

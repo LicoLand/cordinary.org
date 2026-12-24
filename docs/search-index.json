@@ -1,14 +1,14 @@
 [
   {
-    "title": "LicoArc encrypted messaging protocol",
+    "title": "Cordinary encrypted messaging protocol",
     "url": "/",
-    "summary": "Explore the LicoArc Candidate protocol for end-to-end encrypted messaging, independent device identity, reliable exchange, and federation across untrusted relays.",
-    "search": "licoarc home protocol boundary status generation 1 candidate complete eight capabilities canonical source encrypted messaging federation protocol agent communication independent device identity trust stays at the edge protect carry confirm signal"
+    "summary": "Explore the Cordinary Candidate protocol for end-to-end encrypted messaging, independent device identity, reliable exchange, and federation across untrusted relays.",
+    "search": "cordinary home protocol boundary status generation 1 candidate complete eight capabilities canonical source encrypted messaging federation protocol agent communication independent device identity trust stays at the edge protect carry confirm signal"
   },
   {
     "title": "Documentation overview",
     "url": "/docs/",
-    "summary": "Evaluate LicoArc for encrypted agent communication: Endpoint identity, message confirmations, application permissions, and the boundary with MCP and A2A.",
+    "summary": "Evaluate Cordinary for encrypted agent communication: Endpoint identity, message confirmations, application permissions, and the boundary with MCP and A2A.",
     "search": "documentation overview read the protocol from boundary to bytes start with the three-entity model, follow the one exact protocol line, then inspect capability semantics and source verification. overview documentation endpoint station network eight capabilities canonical source encrypted agent communication isolated runtime tool permissions authenticated confirmations MCP A2A application integration"
   },
   {
@@ -68,7 +68,7 @@
   {
     "title": "Governance & license",
     "url": "/docs/governance/",
-    "summary": "LicoArc source is available under Apache-2.0; protocol publication and federation governance remain separately controlled lifecycle concerns.",
-    "search": "governance & license governance and license licoarc source is available under apache-2.0; protocol publication and federation governance remain separately controlled lifecycle concerns. governance license apache 2.0 publication candidate source contribution"
+    "summary": "Cordinary source is available under Apache-2.0; protocol publication and federation governance remain separately controlled lifecycle concerns.",
+    "search": "governance & license governance and license cordinary source is available under apache-2.0; protocol publication and federation governance remain separately controlled lifecycle concerns. governance license apache 2.0 publication candidate source contribution"
   }
 ]

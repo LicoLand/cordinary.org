@@ -1,5 +1,5 @@
 ---
-name: Lico Arc — the protocol, running
+name: Cordinary — the protocol, running
 description: A paper page with one ink panel in which a protected record runs the protocol, carried into precise documentation.
 colors:
   canvas: "#0f1036"
@@ -49,7 +49,7 @@ components:
     height: "3.4rem"
 ---
 
-# Design System: Lico Arc — the protocol, running
+# Design System: Cordinary — the protocol, running
 
 Updated: 2026-11-16
 
