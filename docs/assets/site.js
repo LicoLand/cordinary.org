@@ -13,9 +13,9 @@
   updateThemeButton();
   themeButton?.addEventListener('click', () => {
     root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-    try { localStorage.setItem('licoarc-theme', root.dataset.theme); } catch {}
+    try { localStorage.setItem('cordinary-theme', root.dataset.theme); } catch {}
     updateThemeButton();
-    document.dispatchEvent(new CustomEvent('licoarc:theme'));
+    document.dispatchEvent(new CustomEvent('cordinary:theme'));
   });
 
   const motionButton = document.querySelector('[data-motion-toggle]');
@@ -32,12 +32,12 @@
     document.body.classList.toggle('motion-paused', paused);
     window.CreamField?.setPaused(paused);
     window.NightSky?.setPaused(paused);
-    document.dispatchEvent(new CustomEvent('licoarc:motion', { detail: { paused } }));
+    document.dispatchEvent(new CustomEvent('cordinary:motion', { detail: { paused } }));
   };
   updateMotion();
   motionButton?.addEventListener('click', () => {
     motionPaused = !motionPaused;
-    try { localStorage.setItem('licoarc-motion', motionPaused ? 'paused' : 'active'); } catch {}
+    try { localStorage.setItem('cordinary-motion', motionPaused ? 'paused' : 'active'); } catch {}
     updateMotion();
   });
   reducedMotion.addEventListener('change', updateMotion);

@@ -1,4 +1,4 @@
-/* Owned by licoarc.com. One protected exchange, step by step: write, protect, carry in, carry out, verify,
+/* Owned by cordinary.org. One protected exchange, step by step: write, protect, carry in, carry out, verify,
    confirm back, rest. A page draws each frame its own way and may jump to a phase. */
 window.LicoFlow = (draw) => {
   "use strict";
